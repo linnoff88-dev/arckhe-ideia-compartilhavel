@@ -1,6 +1,6 @@
 # Ideia compartilhável
 
-[![Ideia compartilhável](guia/assets/banner.jpg)](https://inematds.github.io/ideia-compartilhavel/guia/)
+[![Ideia compartilhável](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ideia-compartilhavel/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ Um método gratuito para quem tem um produto ou um negócio pequeno e quer que o
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/ideia-compartilhavel/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-ideia-compartilhavel/guia/**
 
 ## O pedido para colar na sua IA
 
@@ -60,9 +60,9 @@ Escolha do modelo criativo: neste projeto, só pela assinatura (Claude Code ou C
 3. 🤖 **Exemplos 2 e 3**: o pedido mestre rodado no Codex da assinatura (`echo "<pedido preenchido>" | codex exec --skip-git-repo-check -`) para uma oficina e uma livraria inventadas. Feito.
 4. 🧠 **Guia PT**: `python3 ~/.claude/skills/projetos-landing-guia/assets/novo-guia.py ideia-compartilhavel --monta`, banners e fotos pelo Codex `image_gen` (`gerar-banner.sh`), conferência com `python3 ~/projetos/wifi/scripts/pronto-para-revisar.py ideia-compartilhavel`. Feito.
 5. 🤖 **Revisor independente**: `claude -p` com o modelo de `~/.claude/runbooks/revisor-independente.md`; nota em `revisor-nota.py`. Feito.
-6. 🤖 **EN e ES**: `novo-guia.py ideia-compartilhavel --idiomas` (tradutor central `inema-traduz`) e banners por idioma (`gerar-banner.sh --lang en|es`). Feito; conferências EN e ES aprovadas.
+6. 🤖 **EN e ES**: `novo-guia.py ideia-compartilhavel --idiomas` (tradutor central `arckhe-traduz`) e banners por idioma (`gerar-banner.sh --lang en|es`). Feito; conferências EN e ES aprovadas.
 7. ⚙️ **Publicação**: `git push` na `main`; o GitHub Pages publica sozinho pelo workflow. Feito (15/12/2026).
 8. 🤖 **Vídeos de demonstração**: um por exemplo, pelo `/explicavideo` no inemaccbot; entram na seção de vídeo do guia (3 idiomas) e aqui no README. Pendente.
-9. 🧠 **Portal e redes**: card no inema.club (`atualiza-portal`), Telegram INEMA.VIBE e Instagram/TikTok, depois dos vídeos. Pendente.
+9. 🧠 **Portal e redes**: card no arckhe (`atualiza-portal`), Telegram ARCKHÉ AI.VIBE e Instagram/TikTok, depois dos vídeos. Pendente.
 
 Visões: Roadmap (este README, o guia e `metodo.md`) · Playbook (não há construção técnica a repetir; o pedido mestre é o passo a passo) · Kit (este repo).

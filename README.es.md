@@ -1,6 +1,6 @@
 # Idea compartible
 
-[![Idea compartible](guia/assets/banner-es.jpg)](https://inematds.github.io/ideia-compartilhavel/guia/es/)
+[![Idea compartible](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ideia-compartilhavel/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ Un método gratuito para quienes tienen un producto o un negocio pequeño y quie
 
 ## 📖 Guía de uso
 
-Guía completa (página de presentación y paso a paso): **https://inematds.github.io/ideia-compartilhavel/guia/es/**
+Guía completa (página de presentación y paso a paso): **https://linnoff88-dev.github.io/arckhe-ideia-compartilhavel/guia/es/**
 
 ## La instrucción para pegar en tu IA
 
@@ -60,9 +60,9 @@ En este proyecto, el modelo creativo se usa exclusivamente mediante la suscripci
 3. 🤖 **Ejemplos 2 y 3**. Se ejecutó la instrucción maestra con la suscripción de Codex (`echo "<instrucción completada>" | codex exec --skip-git-repo-check -`) para un taller y una librería ficticios. Completado.
 4. 🧠 **Guía en portugués**. Se armó con `python3 ~/.claude/skills/projetos-landing-guia/assets/novo-guia.py ideia-compartilhavel --monta`, se crearon los banners y las fotos con `image_gen` de Codex (`gerar-banner.sh`) y se verificó con `python3 ~/projetos/wifi/scripts/pronto-para-revisar.py ideia-compartilhavel`. Completado.
 5. 🤖 **Revisión independiente**. Se usó `claude -p` con la plantilla de `~/.claude/runbooks/revisor-independente.md` y se registró la calificación con `revisor-nota.py`. Completado.
-6. 🤖 **Inglés y español**. Se usó `novo-guia.py ideia-compartilhavel --idiomas` (traductor central `inema-traduz`) y se generaron banners para cada idioma (`gerar-banner.sh --lang en|es`). Completado. Las versiones en inglés y español pasaron la verificación.
+6. 🤖 **Inglés y español**. Se usó `novo-guia.py ideia-compartilhavel --idiomas` (traductor central `arckhe-traduz`) y se generaron banners para cada idioma (`gerar-banner.sh --lang en|es`). Completado. Las versiones en inglés y español pasaron la verificación.
 7. ⚙️ **Publicación**. Se ejecutó `git push` en `main`. GitHub Pages publica automáticamente mediante el flujo de trabajo. Completado (15/12/2026).
 8. 🤖 **Videos de demostración**. Se hará uno por ejemplo con `/explicavideo` en inemaccbot. Se agregarán a la sección de videos de la guía en los tres idiomas y a este README. Pendiente.
-9. 🧠 **Portal y redes**. Después de los videos, se agregará una tarjeta en inema.club (`atualiza-portal`) y se publicará en Telegram INEMA.VIBE, Instagram y TikTok. Pendiente.
+9. 🧠 **Portal y redes**. Después de los videos, se agregará una tarjeta en arckhe (`atualiza-portal`) y se publicará en Telegram ARCKHÉ AI.VIBE, Instagram y TikTok. Pendiente.
 
 Tres formas de consultar el proyecto: Roadmap (este README, la guía y `metodo.md`) · Playbook (la instrucción maestra sirve de paso a paso, ya que no hay una implementación técnica que reproducir) · Kit (este repositorio).

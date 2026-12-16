@@ -1,16 +1,17 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ideia compartilhável — a entrega que o seu cliente quer filmar</title>
 <meta name="description" content="Seu produto é bom, mas ninguém filma a entrega. Descreva o seu negócio para uma IA criativa e saia com um truque de entrega que o cliente quer gravar e mostrar.">
 <meta property="og:title" content="Ideia compartilhável: a entrega que o seu cliente quer filmar">
-<meta property="og:description" content="Uma IA criativa transforma o seu produto numa cena que dá vontade de mostrar. Grátis no inema.club.">
-<meta property="og:image" content="https://inematds.github.io/ideia-compartilhavel/guia/assets/banner.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/ideia-compartilhavel/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/ideia-compartilhavel/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/ideia-compartilhavel/guia/es/">
+<meta property="og:description" content="Uma IA criativa transforma o seu produto numa cena que dá vontade de mostrar. Grátis no arckhe.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-ideia-compartilhavel/guia/assets/banner.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-ideia-compartilhavel/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-ideia-compartilhavel/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-ideia-compartilhavel/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -18,18 +19,18 @@
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
     --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
-    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
-    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    --fill:#6C67BD; --tinta:#0a0a14; --amb-t:#6C67BD; --amb:#6C67BD;
+    --link:#6C67BD; --foco:#6C67BD; --dica:#16161e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#6C67BD;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --amb-t:#1a1a22; --amb:#6C67BD; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309; --azul:#0b63c4;
     --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
     color-scheme:light;
   }
@@ -40,7 +41,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
@@ -54,7 +55,7 @@
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
   .marca .logo{color:var(--amb-t)}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
   .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
   .lang{display:inline-flex;gap:2px}
@@ -67,11 +68,11 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
   .cta{display:flex;flex-wrap:wrap;gap:12px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -183,7 +184,7 @@
   .medido{border-left:3px solid var(--fill);padding-left:12px;font-weight:500}
   .msgs{display:grid;gap:10px;margin-top:6px}
   .msg{background:#1f2c33;color:#e9edef;border-radius:14px 14px 14px 4px;padding:12px 14px;font-size:.97rem;max-width:30em}
-  .msg u{color:#53bdeb;text-decoration:underline}
+  .msg u{color:#697B93;text-decoration:underline}
   .lista{list-style:none;margin:0;padding:0}
   .lista li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
   .lista li:first-child{border-top:none}
@@ -240,7 +241,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -282,7 +283,7 @@
 /* só as cenas deste guia */
 .scan .palco{position:relative;height:190px;border-radius:12px;background:var(--card);border:1px solid var(--line);overflow:hidden}
 .cena-torta .prato{position:absolute;left:50%;bottom:22px;width:180px;height:14px;margin-left:-90px;border-radius:50%;background:#cbd5e1}
-.cena-torta .boneca{position:absolute;left:50%;bottom:70px;width:22px;height:46px;margin-left:-11px;border-radius:11px 11px 4px 4px;background:#f9a8d4;box-shadow:0 -16px 0 -4px #fde68a}
+.cena-torta .boneca{position:absolute;left:50%;bottom:70px;width:22px;height:46px;margin-left:-11px;border-radius:11px 11px 4px 4px;background:#f9a8d4;box-shadow:0 -16px 0 -4px #AA85B1}
 .cena-torta .saia{position:absolute;left:50%;bottom:30px;width:150px;height:62px;margin-left:-75px;border-radius:70px 70px 12px 12px;background:linear-gradient(#fff7ed,#fbcfe8);transform:scaleY(.15);transform-origin:bottom}
 .cena-torta .saia.on{transform:scaleY(1);transition:transform .7s ease-out,opacity .3s}
 .cena-torta .tampa{position:absolute;left:50%;bottom:30px;width:156px;height:120px;margin-left:-78px;border-radius:80px 80px 10px 10px;background:rgba(186,230,253,.28);border:2px solid rgba(186,230,253,.8);opacity:1!important;transition:transform .7s ease-in-out}
@@ -296,13 +297,13 @@
 .cena-ficha .f-l{margin:8px 0;font-size:.82rem}
 .cena-ficha .f-aba-area{position:relative;min-height:74px}
 .cena-ficha .f-rev{margin:0;padding:12px;font:800 1rem/1.25 Sora,sans-serif;text-transform:uppercase;text-align:center;color:#991b1b}
-.cena-ficha .f-aba{position:absolute;inset:0;display:grid;place-items:center;background:#FACC15;color:#1a1206;border-radius:8px;font:700 .85rem Sora,sans-serif;opacity:1!important;transform-origin:top;transition:transform .7s ease-in-out}.cena-ficha .f-aba span{transition:opacity .2s}
+.cena-ficha .f-aba{position:absolute;inset:0;display:grid;place-items:center;background:#6C67BD;color:#0a0a14;border-radius:8px;font:700 .85rem Sora,sans-serif;opacity:1!important;transform-origin:top;transition:transform .7s ease-in-out}.cena-ficha .f-aba span{transition:opacity .2s}
 .cena-ficha .f-aba.on{transform:scaleY(.1)}.cena-ficha .f-aba.on span{opacity:0}
 .cena-ficha .balao{margin:12px 0 0;display:inline-block;background:var(--card);border:1px solid var(--line);border-radius:14px 14px 14px 2px;padding:8px 12px;font-weight:600}
 .scan .custo-l{margin:10px 0 0;font:600 .78rem Sora,sans-serif;color:var(--mut)}
 .cena-livro .mesa{display:grid;grid-template-columns:70px 1fr;gap:12px;align-items:stretch}
 .cena-livro .livro{border-radius:4px 10px 10px 4px;background:linear-gradient(90deg,#1e3a8a 0 14%,#2563eb 14%);min-height:150px;position:relative}
-.cena-livro .livro span{position:absolute;left:22px;right:10px;top:20px;height:6px;border-radius:3px;background:#FACC15;box-shadow:0 14px 0 #93c5fd}
+.cena-livro .livro span{position:absolute;left:22px;right:10px;top:20px;height:6px;border-radius:3px;background:#6C67BD;box-shadow:0 14px 0 #93c5fd}
 .cena-livro .marcador{position:relative;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;min-height:150px}
 .cena-livro .m-fora{margin:0;font:800 1rem/1.3 Sora,sans-serif;transition:opacity .4s}
 .cena-livro .m-fora small{display:block;margin-top:6px;font:400 .82rem Inter,sans-serif;color:var(--mut)}
@@ -317,9 +318,7 @@
   <span class="marca">
     <a class="logo" href="#top">📱 Ideia compartilhável</a>
     <span class="sep" aria-hidden="true">|</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://arckhe" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Seções"><a href="#jeitos">3 exemplos</a><a href="#importantes">Questões</a><a href="#comecar">Na prática</a></nav>
   <span class="lang" aria-label="Idioma"><a class="on" aria-current="true" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
@@ -614,9 +613,9 @@ Regras: não prometa viralização nem invente números de alcance. Se a ideia j
 </div>
 <span aria-live="polite" class="vh" id="aviso" role="status"></span>
 <div class="cartoes3">
-<div class="bloco"><h3>Quer só entender, sem testar?</h3><p class="mut">Leia os <a href="#jeitos">3 exemplos</a> acima. As respostas completas da IA, com as três ideias de cada negócio, estão <a href="https://github.com/inematds/ideia-compartilhavel/tree/main/exemplos" target="_blank" rel="noopener">nesta pasta do projeto</a>.</p></div>
-<div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não há programa para instalar: o método é texto. Ele está no repositório (a pasta pública do projeto no GitHub, um site de projetos abertos) <a href="https://github.com/inematds/ideia-compartilhavel" target="_blank" rel="noopener">github.com/inematds/ideia-compartilhavel</a>.</p></div>
-<div class="bloco"><h3>É técnico?</h3><p class="mut">Não. O método completo, com os 5 elementos, as 5 perguntas e os limites, está na <a href="https://github.com/inematds/ideia-compartilhavel/blob/main/metodo.md" target="_blank" rel="noopener">página do método</a>, e o resumo do projeto na <a href="https://github.com/inematds/ideia-compartilhavel/blob/main/README.md" target="_blank" rel="noopener">página inicial do repositório</a>.</p></div>
+<div class="bloco"><h3>Quer só entender, sem testar?</h3><p class="mut">Leia os <a href="#jeitos">3 exemplos</a> acima. As respostas completas da IA, com as três ideias de cada negócio, estão <a href="https://github.com/linnoff88-dev/arckhe-ideia-compartilhavel/tree/main/exemplos" target="_blank" rel="noopener">nesta pasta do projeto</a>.</p></div>
+<div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não há programa para instalar: o método é texto. Ele está no repositório (a pasta pública do projeto no GitHub, um site de projetos abertos) <a href="https://github.com/linnoff88-dev/arckhe-ideia-compartilhavel" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-ideia-compartilhavel</a>.</p></div>
+<div class="bloco"><h3>É técnico?</h3><p class="mut">Não. O método completo, com os 5 elementos, as 5 perguntas e os limites, está na <a href="https://github.com/linnoff88-dev/arckhe-ideia-compartilhavel/blob/main/metodo.md" target="_blank" rel="noopener">página do método</a>, e o resumo do projeto na <a href="https://github.com/linnoff88-dev/arckhe-ideia-compartilhavel/blob/main/README.md" target="_blank" rel="noopener">página inicial do repositório</a>.</p></div>
 </div>
 </div></div></section>
 
@@ -637,18 +636,18 @@ Regras: não prometa viralização nem invente números de alcance. Se a ideia j
 
 <section class="fecho"><div class="wrap">
 <h2>Que momento da sua entrega o seu cliente filmaria hoje?</h2>
-<p>O método Ideia compartilhável é grátis no <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>, direto na internet.</p>
+<p>O método Ideia compartilhável é grátis no <a href="https://arckhe" target="_blank" rel="noopener">arckhe</a>, direto na internet.</p>
 <div class="cta"><a class="btn" href="#comecar">Copiar o pedido</a></div>
-<p class="tresv"><a href="https://github.com/inematds/ideia-compartilhavel/blob/main/metodo.md" target="_blank" rel="noopener">O método completo</a><a href="https://github.com/inematds/ideia-compartilhavel/tree/main/exemplos" target="_blank" rel="noopener">Os 3 exemplos</a><a href="https://github.com/inematds/ideia-compartilhavel" target="_blank" rel="noopener">O projeto no GitHub</a></p>
+<p class="tresv"><a href="https://github.com/linnoff88-dev/arckhe-ideia-compartilhavel/blob/main/metodo.md" target="_blank" rel="noopener">O método completo</a><a href="https://github.com/linnoff88-dev/arckhe-ideia-compartilhavel/tree/main/exemplos" target="_blank" rel="noopener">Os 3 exemplos</a><a href="https://github.com/linnoff88-dev/arckhe-ideia-compartilhavel" target="_blank" rel="noopener">O projeto no GitHub</a></p>
 </div></section>
 
 </main>
 
 <footer><div class="wrap">
   <nav aria-label="Rodapé">
-    <span>Ideia compartilhável · kit do INEMA</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/ideia-compartilhavel" target="_blank" rel="noopener">GitHub</a>
+    <span>Ideia compartilhável · kit do ARCKHÉ AI</span>
+    <a class="arckhe" href="https://arckhe" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-ideia-compartilhavel" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Tema claro</button>
 </div></footer>

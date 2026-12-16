@@ -1,6 +1,6 @@
 # Shareable Idea
 
-[![Shareable Idea](guia/assets/banner-en.jpg)](https://inematds.github.io/ideia-compartilhavel/guia/en/)
+[![Shareable Idea](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ideia-compartilhavel/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ A free method for anyone with a product or a small business who wants customers 
 
 ## 📖 User guide
 
-Full guide (landing page and step-by-step instructions) **https://inematds.github.io/ideia-compartilhavel/guia/en/**
+Full guide (landing page and step-by-step instructions) **https://linnoff88-dev.github.io/arckhe-ideia-compartilhavel/guia/en/**
 
 ## The prompt to paste into your AI
 
@@ -60,9 +60,9 @@ This project uses creative models exclusively through a Claude Code or Codex sub
 3. 🤖 **Examples 2 and 3.** Ran the master prompt through the Codex subscription (`echo "<filled-in prompt>" | codex exec --skip-git-repo-check -`) for a fictional auto repair shop and bookstore. Done.
 4. 🧠 **Portuguese guide.** Built the guide with `python3 ~/.claude/skills/projetos-landing-guia/assets/novo-guia.py ideia-compartilhavel --monta`, generated banners and photos using Codex `image_gen` (`gerar-banner.sh`), and ran `python3 ~/projetos/wifi/scripts/pronto-para-revisar.py ideia-compartilhavel` to verify it. Done.
 5. 🤖 **Independent review.** Ran `claude -p` with the template in `~/.claude/runbooks/revisor-independente.md` and recorded the score with `revisor-nota.py`. Done.
-6. 🤖 **English and Spanish.** Translated the guide with `novo-guia.py ideia-compartilhavel --idiomas` (using the central translator `inema-traduz`) and generated banners for each language (`gerar-banner.sh --lang en|es`). Done.
+6. 🤖 **English and Spanish.** Translated the guide with `novo-guia.py ideia-compartilhavel --idiomas` (using the central translator `arckhe-traduz`) and generated banners for each language (`gerar-banner.sh --lang en|es`). Done.
 7. ⚙️ **Publishing.** Push to `main`. GitHub Pages publishes automatically through the workflow. Done (2026-12-15).
 8. 🤖 **Demo videos.** Create one video per example with `/explicavideo` in inemaccbot, then add the videos to the guide’s video section in all three languages and to this README. Pending.
-9. 🧠 **Portal and social media.** Add a card to inema.club (`atualiza-portal`) and post to INEMA.VIBE on Telegram and to Instagram and TikTok once the videos are ready. Pending.
+9. 🧠 **Portal and social media.** Add a card to arckhe (`atualiza-portal`) and post to ARCKHÉ AI.VIBE on Telegram and to Instagram and TikTok once the videos are ready. Pending.
 
 **Project resources** · Roadmap (this README, the guide, and `metodo.md`) · Playbook (the master prompt walks you through the method without any technical setup) · Kit (this repository)
